@@ -8,6 +8,8 @@ def check(folder):
     required = ["README.md", "texts.md", "screenshots/README.md",
                 "code/project.godot", "code/Player.cs", "code/player.tscn",
                 "code/DodgeTheCreeps.csproj"]
+    if folder.name in ("lesson_03", "lesson_04"):
+        required = required[:4] + ["code/Game.gd", "code/Game.tscn"]
     errors = [name for name in required if not (folder / name).is_file()]
     for doc in folder.rglob("*.md"):
         for target in re.findall(r"\]\(([^)]+)\)", doc.read_text(encoding="utf-8")):
@@ -28,3 +30,4 @@ if __name__ == "__main__":
     problems = check(Path("lesson_" + parser.parse_args().lesson))
     if problems:
         raise SystemExit("\n".join(problems))
+

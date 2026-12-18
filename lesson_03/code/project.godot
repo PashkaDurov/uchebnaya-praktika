@@ -1,0 +1,15 @@
+config_version=5
+[application]
+config/name="Emberfall"
+run/main_scene="res://Game.tscn"
+[display]
+window/size/viewport_width=480
+window/size/viewport_height=270
+window/size/window_width_override=1200
+window/size/window_height_override=675
+window/stretch/mode="viewport"
+window/stretch/aspect="keep"
+[rendering]
+renderer/rendering_method="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+textures/canvas_textures/default_texture_filter=0
