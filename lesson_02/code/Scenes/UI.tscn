@@ -1,0 +1,111 @@
+[gd_scene format=3]
+[ext_resource type="Script" path="res://Hud.cs" id="1"]
+[ext_resource type="Texture2D" path="res://art/progress_transparent.svg" id="2"]
+[ext_resource type="Texture2D" path="res://art/progress_red.svg" id="3"]
+[ext_resource type="Texture2D" path="res://art/progress_blue.svg" id="4"]
+[ext_resource type="Texture2D" path="res://art/coin.svg" id="5"]
+[ext_resource type="Texture2D" path="res://art/2x/Up.svg" id="6"]
+[ext_resource type="Texture2D" path="res://art/1x/Up.svg" id="7"]
+[ext_resource type="Texture2D" path="res://art/2x/Down.svg" id="8"]
+[ext_resource type="Texture2D" path="res://art/1x/Down.svg" id="9"]
+[ext_resource type="Texture2D" path="res://art/2x/Left.svg" id="10"]
+[ext_resource type="Texture2D" path="res://art/1x/Left.svg" id="11"]
+[ext_resource type="Texture2D" path="res://art/2x/Right.svg" id="12"]
+[ext_resource type="Texture2D" path="res://art/1x/Right.svg" id="13"]
+
+[node name="UI" type="Control" node_paths=PackedStringArray("_healthBar","_healthLabel","_shieldBar","_shieldLabel","_coinLabel")]
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1")
+_healthBar = NodePath("CanvasLayer/HP_DP/health_bar")
+_healthLabel = NodePath("CanvasLayer/HP_DP/health_label")
+_shieldBar = NodePath("CanvasLayer/HP_DP/shield_bar")
+_shieldLabel = NodePath("CanvasLayer/HP_DP/shield_label")
+_coinLabel = NodePath("CanvasLayer/Items/Labels/Coin")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." ]
+
+
+[node name="HP_DP" type="HBoxContainer" parent="CanvasLayer" ]
+offset_left = 14
+offset_top = 12
+offset_right = 182
+offset_bottom = 76
+theme_override_constants/separation = 10
+
+[node name="health_bar" type="TextureProgressBar" parent="CanvasLayer/HP_DP" ]
+fill_mode = 3
+texture_under = ExtResource("2")
+texture_over = ExtResource("2")
+texture_progress = ExtResource("3")
+
+[node name="health_label" type="Label" parent="CanvasLayer/HP_DP" ]
+theme_override_font_sizes/font_size = 24
+custom_minimum_size = Vector2(52,0)
+
+[node name="shield_bar" type="TextureProgressBar" parent="CanvasLayer/HP_DP" ]
+fill_mode = 3
+texture_under = ExtResource("2")
+texture_over = ExtResource("2")
+texture_progress = ExtResource("4")
+
+[node name="shield_label" type="Label" parent="CanvasLayer/HP_DP" ]
+theme_override_font_sizes/font_size = 24
+custom_minimum_size = Vector2(52,0)
+
+[node name="Items" type="HBoxContainer" parent="CanvasLayer" ]
+offset_left = 12
+offset_top = 82
+offset_right = 122
+offset_bottom = 116
+
+[node name="Logos" type="VBoxContainer" parent="CanvasLayer/Items" ]
+
+
+[node name="Labels" type="VBoxContainer" parent="CanvasLayer/Items" ]
+
+
+[node name="Coin" type="TextureRect" parent="CanvasLayer/Items/Logos" ]
+texture = ExtResource("5")
+
+[node name="Coin" type="Label" parent="CanvasLayer/Items/Labels" ]
+theme_override_font_sizes/font_size = 23
+
+[node name="Buttons" type="Node2D" parent="CanvasLayer" ]
+
+
+[node name="UpArrow" type="TouchScreenButton" parent="CanvasLayer/Buttons" ]
+position = Vector2(32, 534)
+texture_normal = ExtResource("6")
+texture_pressed = ExtResource("7")
+action = "ui_up"
+passby_press = true
+modulate = Color(1,1,1,0.82)
+
+[node name="DownArrow" type="TouchScreenButton" parent="CanvasLayer/Buttons" ]
+position = Vector2(32, 618)
+texture_normal = ExtResource("8")
+texture_pressed = ExtResource("9")
+action = "ui_down"
+passby_press = true
+modulate = Color(1,1,1,0.82)
+
+[node name="LeftArrow" type="TouchScreenButton" parent="CanvasLayer/Buttons" ]
+position = Vector2(1092, 618)
+texture_normal = ExtResource("10")
+texture_pressed = ExtResource("11")
+action = "ui_left"
+passby_press = true
+modulate = Color(1,1,1,0.82)
+
+[node name="RightArrow" type="TouchScreenButton" parent="CanvasLayer/Buttons" ]
+position = Vector2(1176, 618)
+texture_normal = ExtResource("12")
+texture_pressed = ExtResource("13")
+action = "ui_right"
+passby_press = true
+modulate = Color(1,1,1,0.82)
+
