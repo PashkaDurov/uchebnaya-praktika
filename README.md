@@ -8,3 +8,4 @@
 | 02 | [Подземелье, враги и интерфейс GoDot](lesson_02/README.md) | [Код](lesson_02/code) | [7 кадров](lesson_02/screenshots/README.md) |
 | 03 | [Emberfall · Платформер и две карты](lesson_03/README.md) | [Код](lesson_03/code) | [Снимки](lesson_03/screenshots/README.md) |
 | 04 | [Emberfall · Музыка, свет и интерфейс](lesson_04/README.md) | [Код](lesson_04/code) | [Снимки](lesson_04/screenshots/README.md) |
+| 05 | [CoinQuest · LibGDX и Kotlin](lesson_05/README.md) | [Код](lesson_05/code) | [Снимки](lesson_05/screenshots/README.md) |

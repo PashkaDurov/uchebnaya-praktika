@@ -1,0 +1,47 @@
+uiskin.png
+size: 128,32
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+bar
+  rotate: false
+  xy: 0, 0
+  size: 18, 18
+  orig: 18, 18
+  offset: 0, 0
+  index: -1
+life
+  rotate: false
+  xy: 20, 0
+  size: 18, 18
+  orig: 18, 18
+  offset: 0, 0
+  index: -1
+btn
+  rotate: false
+  xy: 40, 0
+  size: 18, 18
+  orig: 18, 18
+  offset: 0, 0
+  index: -1
+hover
+  rotate: false
+  xy: 60, 0
+  size: 18, 18
+  orig: 18, 18
+  offset: 0, 0
+  index: -1
+down
+  rotate: false
+  xy: 80, 0
+  size: 18, 18
+  orig: 18, 18
+  offset: 0, 0
+  index: -1
+shade
+  rotate: false
+  xy: 100, 0
+  size: 18, 18
+  orig: 18, 18
+  offset: 0, 0
+  index: -1
