@@ -11,3 +11,4 @@
 | 05 | [CoinQuest · LibGDX и Kotlin](lesson_05/README.md) | [Код](lesson_05/code) | [Снимки](lesson_05/screenshots/README.md) |
 | 06 | [RobloxQuest · Roblox Studio и Luau](lesson_06/README.md) | [Код](lesson_06/code) | [Снимки](lesson_06/screenshots/README.md) |
 | 07 | [Монетный рывок · Roblox Studio и Luau](lesson_07/README.md) | [Код](lesson_07/code) | [Проект](lesson_07/code/RobloxQuest7.rbxlx) |
+| 08 | [Emberfall · Паттерны, баланс и оптимизация](lesson_08/README.md) | [Код](lesson_08/code) | [Снимки](lesson_08/screenshots/README.md) |
