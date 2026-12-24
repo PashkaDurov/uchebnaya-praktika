@@ -1,0 +1,48 @@
+
+game.png
+size: 512, 512
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+coin
+  rotate: false
+  xy: 484, 272
+  size: 14, 14
+  orig: 14, 14
+  offset: 0, 0
+  index: -1
+enemy
+  rotate: false
+  xy: 484, 288
+  size: 12, 18
+  orig: 12, 18
+  offset: 0, 0
+  index: -1
+player_idle
+  rotate: false
+  xy: 498, 288
+  size: 12, 18
+  orig: 12, 18
+  offset: 0, 0
+  index: -1
+player_run_0
+  rotate: false
+  xy: 2, 2
+  size: 12, 18
+  orig: 12, 18
+  offset: 0, 0
+  index: -1
+sky
+  rotate: false
+  xy: 2, 36
+  size: 480, 270
+  orig: 480, 270
+  offset: 0, 0
+  index: -1
+stone
+  rotate: false
+  xy: 2, 22
+  size: 80, 12
+  orig: 80, 12
+  offset: 0, 0
+  index: -1
