@@ -12,4 +12,4 @@
 | 06 | [RobloxQuest · Roblox Studio и Luau](lesson_06/README.md) | [Код](lesson_06/code) | [Снимки](lesson_06/screenshots/README.md) |
 | 07 | [Монетный рывок · Roblox Studio и Luau](lesson_07/README.md) | [Код](lesson_07/code) | [Проект](lesson_07/code/RobloxQuest7.rbxlx) |
 | 08 | [Emberfall · Паттерны, баланс и оптимизация](lesson_08/README.md) | [Код](lesson_08/code) | [Снимки](lesson_08/screenshots/README.md) |
-| 08 | [Emberfall · CoinQuest ·  Сети, гит и кооператив](lesson_09/README.md) | [Код](lesson_09/code) | [Снимки](lesson_09/screenshots/README.md) |
+| 09 | [Emberfall · CoinQuest ·  Сети, гит и кооператив](lesson_09/README.md) | [Код](lesson_09/code) | [Снимки](lesson_09/screenshots/README.md) |
