@@ -17,3 +17,10 @@ Thumbs.db
 build/
 *.log
 *.user
+Saved/
+.gradle/
+.kotlin/
+local.properties
+*.rbxlx.lock
+*.rbxl.lock
+*.tmp
